@@ -1,22 +1,5 @@
 <!DOCTYPE html>
-<%
-	'Creo l'oggetto capace di gestire la connessione con il DB e lo assegno alla variabile connessione
-	set connessione = server.createObject("ADODB.Connection")
-	'Creo l'oggetto capace di raccogliere i dati e lo assegno alla variabile recrodSet
-	set recordSet = server.createObject("ADODB.Recordset")
-	
-	'Preparo una stringa contenente le info necessarie per connettersi al database
-	stringaConnessione = "Driver={MySQL ODBC 8.0 ANSI Driver}; Server=192.168.120.2; Port=3306; Database=toska_emanuel; UID=emanuel5sia; password=toska; option=3"
-	
-	'Apro la connessione verso il DB usando la stringa preparata in precedenza
-	connessione.open(stringaConnessione)
-	
-	'Preparo una stringa con il comando SQL da dover eseguire
-	stringaSQL = "SELECT * from cose_da_fare"
-	
-	'Eseguo il comando sulla connessione aperta in precedenza e raccolgo i dati nel recordSet
-	recordSet.open stringaSQL, connessione
-%>
+
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
