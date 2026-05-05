@@ -1,0 +1,118 @@
+:root {
+  --text-color-a: rgb(255, 255, 255);
+  --text-color-b: rgb(175, 175, 175);
+  --text-color-c: rgb(130, 130, 130);
+
+  --background-color-a: rgb(0, 0, 0);
+  --background-color-b: rgb(10, 10, 10);
+  --background-color-c: rgb(25, 25, 25);
+
+  --purple-a: #dd00ff;
+  --purple-b: #b500d1;
+
+  --red: #ff008b;
+  --yellow: #ffe800;
+  --green: #00ff6c;
+
+  --title-font: "Roboto", sans-serif;
+  --body-font: "Roboto", Sans-serif;
+  --page-width: 640px;
+
+  --box-shadow-a: 0 0 20px 5px var(--background-color-a);
+  --box-shadow-b: 0 0 20px 5px var(--background-color-b);
+  --box-shadow-c: 0 0 20px 0 var(--background-color-a);
+  --drop-shadow: 0 0 20px var(--background-color-a);
+
+  --border-radius-a: 16px;
+  --border-radius-b: 9999px;
+
+  --text-padding: 5px 15px;
+  --background-padding: 16px;
+  --header-height: 50px;
+  --viewport-height: 100vh;
+}
+
+body {
+  font-family: Arial;
+  color: white;
+}
+header {
+  position: fixed;
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  padding: 0 10px;
+  width: 100%;
+  height: var(--header-height);
+  top: 0;
+  background-color: var(--background-color-c);
+  box-shadow: var(--box-shadow-a);
+  z-index: 9;
+}
+
+header #logo {
+  position: fixed;
+  color: var(--purple-a);
+  left: 1.25rem;
+  height: 2rem;
+  width: 2rem;
+  transition: color 200ms ease-in-out;
+}
+
+header #logo:hover {
+  color: var(--purple-b);
+}
+
+header #logo img {
+  width: 100%;
+}
+
+header #page-title {
+  position: fixed;
+  left: 4rem;
+  margin: 0;
+  color: var(--text-color-a);
+  font-family: var(--body-font);
+}
+header #side-menu-toggle {
+  display: none;
+  cursor: pointer;
+  color: var(--text-color-a);
+  font-size: 1.25rem;
+}
+
+body.fullscreen header {
+  display: none;
+}
+.split {
+  height: 100%;
+  width: 50%;
+  position: fixed;
+  z-index: 1;
+  top: 0;
+  overflow-x: hidden;
+  padding-top: 20px;
+}
+
+.left {
+  left: 0;
+  background-color: #111;
+}
+
+.right {
+  right: 0;
+  background-color: red;
+}
+
+.centered {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  text-align: center;
+}
+
+.centered img {
+  width: 150px;
+  border-radius: 50%;
+}

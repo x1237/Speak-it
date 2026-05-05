@@ -1,0 +1,44 @@
+<%@ language="VBscript" %>
+<!DOCTYPE html>
+<head lang="en">
+  <!-- TAGS -->
+  <title>New post</title>
+  <meta name="description" content="Forum" />
+
+  <!-- STYLE -->
+  <link rel="stylesheet" href="css/new-post.css" />
+  <header>
+    <a id="logo" href="/">
+      <img src="media/Dragon.svg" />
+    </a>
+    <h1 id="page-title">Speak-it</h1>
+  </header>
+</head>
+<body>
+  <main id="page-content">
+    <div id="posts-list">
+      <div id="filter-list" class="box">
+        <div class="filter">
+          <p>Create new post!</p>
+        </div>
+      </div>
+    </div>
+    <aside id="posts-list">
+      <div id="side-menu-container">
+        <div id="subreddits-list" class="box">
+          <input class="input" type="text" placeholder="Title" />
+        </div>
+      </div>
+      <br />
+      <div id="feeds-list" class="box">
+        <p>Description:</p>
+        <p><input class="input" type="text2" /></p>
+        <form method="post">
+          <label for="file"></label>
+          <input id="file" name="file" type="file" />
+          <button>Upload</button>
+        </form>
+      </div>
+    </aside>
+  </main>
+</body>

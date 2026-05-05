@@ -1,0 +1,94 @@
+
+<!DOCTYPE html>
+<head lang="en">
+  <!-- TAGS -->
+  <title>Speak-it Loud</title>
+  <meta name="description" content="Forum" />
+
+  <!-- STYLE -->
+  <link rel="stylesheet" href="css/style.css" />
+  <header>
+    <a id="logo" href="/">
+      <img src="media/Dragon.svg" />
+    </a>
+    <h1 id="page-title">Speak-it</h1>
+
+    <!-- search -->
+    <div id="search-bar">
+      <i class="fas fa-search" aria-hidden="true"></i>
+      <input class="input" type="text" placeholder="Search" />
+      <div id="search-results" style="display: none"></div>
+    </div>
+
+    <a href="login.html">Login</a>
+    <a href="signup.html">Signup</a>
+  </header>
+  <script
+    rel="preconnect"
+    src="https://kit.fontawesome.com/241f6baf1e.js"
+    crossorigin="anonymous"
+  ></script>
+</head>
+<body>
+  <!-- page -->
+  <main id="page-content">
+    <div id="posts-list">
+      <div id="filter-list" class="box">
+        <div class="filter"><a href="/"
+          <i class="fas fa-refresh"></i>
+          <p>Refresh</p></a>
+        </div>
+        <div class="filter"><a href="posts.html">
+          <i class="fas fa-image"></i>
+          <p>Your posts</p></a>
+        </div>
+        <div class="filter"><a href="new-post.html">
+          <i class="fas fa-plus"></i>
+          <p>New post</p></a>
+        </div>
+      </div>
+      <div data-feed-id="1" data-post-id="1cic7v4" class="post box">
+				<span class="post-header">
+					<img class="subreddit-icon" src="https://a.thumbs.redditmedia.com/xAjpyOrDN62U0ngUr5if9rCG9DqZEMfTQ_GtHDHr930.png" loading="lazy">
+					<p>s/itookapicture · Posted by u/WestonWestmoreland 8 hours ago</p>
+					
+				</span>
+				<p class="post-title">Barbershop</p>
+				
+				<div class="post-media-container" style="aspect-ratio: 1228 / 1080">
+			<div class="post-media-inner-container">
+				<img class="post-media" src="https://preview.redd.it/7yb0jjhvpzxc1.jpeg?auto=webp&amp;s=f1c92993799873906cfc74c0995d2732d5539cd6" width="1228" height="1080" loading="lazy">
+				
+			</div>
+		</div>
+				<span class="post-footer">
+					<a href="comments.html"><p"Comments"><i class="far fa-comment" aria-hidden="true"></i>22</p></a>
+					
+				</span>
+				
+			</div>
+      <!-- list of posts -->
+    </div>
+    
+
+    <!-- side menu -->
+    <aside id="side-menu">
+      <div id="side-menu-container">
+        <!-- subreddits -->
+        <div id="subreddits-list" class="box">
+          <h2>Your account!</h2>
+          </div>
+        </div>
+
+        <!-- feeds -->
+        <div id="feeds-list" class="box">
+          <span class="post-header">
+            <img class="subreddit-icon" src="https://a.thumbs.redditmedia.com/xAjpyOrDN62U0ngUr5if9rCG9DqZEMfTQ_GtHDHr930.png" loading="lazy">
+          <ul>Name</ul>
+        </div>
+
+
+    <!-- post viewer -->
+    <div id="post-viewer"></div>
+  </main>
+</body>

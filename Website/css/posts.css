@@ -1,0 +1,201 @@
+@import url("https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Sedan+SC&display=swap");
+/*  font-family: "Poppins", sans-serif;
+  font-family: "Sedan SC", serif; */
+:root {
+  --text-color-a: rgb(255, 255, 255);
+  --text-color-b: rgb(175, 175, 175);
+  --text-color-c: rgb(130, 130, 130);
+
+  --background-color-a: rgb(0, 0, 0);
+  --background-color-b: rgb(10, 10, 10);
+  --background-color-c: rgb(25, 25, 25);
+
+  --purple-a: #dd00ff;
+  --purple-b: #b500d1;
+
+  --red: #ff008b;
+  --yellow: #ffe800;
+  --green: #00ff6c;
+
+  --title-font: "Roboto", sans-serif;
+  --body-font: "Roboto", Sans-serif;
+  --page-width: 640px;
+
+  --box-shadow-a: 0 0 20px 5px var(--background-color-a);
+  --box-shadow-b: 0 0 20px 5px var(--background-color-b);
+  --box-shadow-c: 0 0 20px 0 var(--background-color-a);
+  --drop-shadow: 0 0 20px var(--background-color-a);
+
+  --border-radius-a: 16px;
+  --border-radius-b: 9999px;
+
+  --text-padding: 5px 15px;
+  --background-padding: 16px;
+  --header-height: 50px;
+  --viewport-height: 100vh;
+}
+* {
+  box-sizing: border-box;
+  margin-top: 0;
+  padding: 0;
+}
+body {
+  background-color: var(--background-color-a);
+}
+
+header {
+  position: fixed;
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  padding: 0 10px;
+  width: 100%;
+  height: var(--header-height);
+  top: 0;
+  background-color: var(--background-color-c);
+  box-shadow: var(--box-shadow-a);
+  z-index: 9;
+}
+
+header #logo {
+  position: fixed;
+  color: var(--purple-a);
+  left: 1.25rem;
+  height: 2rem;
+  width: 2rem;
+  transition: color 200ms ease-in-out;
+}
+
+header #logo:hover {
+  color: var(--purple-b);
+}
+
+header #logo img {
+  width: 100%;
+}
+
+header #page-title {
+  position: fixed;
+  left: 4rem;
+  margin: 0;
+  color: var(--text-color-a);
+}
+header #side-menu-toggle {
+  display: none;
+  cursor: pointer;
+  color: var(--text-color-a);
+  font-size: 1.25rem;
+}
+body.fullscreen header {
+  display: none;
+}
+.button {
+  display: flex;
+  gap: 10px;
+  justify-content: center;
+  align-items: center;
+  border: none;
+  border-radius: var(--border-radius-a);
+  outline: none;
+  padding: var(--text-padding);
+  color: var(--text-color-a);
+  background-color: var(--background-color-a);
+  text-align: center;
+  transition: 200ms ease-in-out;
+  cursor: pointer;
+  text-decoration: none;
+}
+
+.button:hover {
+  color: var(--text-color-a);
+  background-color: var(--purple-a);
+  text-decoration: none;
+}
+
+.button-group {
+  margin-top: 1rem;
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+  gap: 1rem 30px;
+  justify-content: center;
+}
+
+.button.icon {
+  display: inline-block;
+  background: none;
+  padding: 0;
+  width: 1rem;
+}
+
+.button.icon:hover {
+  background: none;
+  color: var(--purple-a);
+}
+
+.button .icon {
+  font-size: 1rem;
+}
+
+p {
+  font-family: "Poppins", sans-serif;
+  margin: 0;
+  font-size: 13px;
+  font-weight: 300;
+  color: var(--text-color-a);
+}
+h3 {
+  margin: 0;
+  padding: 0;
+  font-family: "Sedan SC", serif;
+  font-weight: 400;
+  color: #2d2d2d;
+  font-size: 24px;
+  color: var(--text-color-a);
+}
+a {
+  text-decoration: none !important;
+  transition: all 0.5s ease-in-out;
+}
+.container {
+  margin: 0 auto;
+  max-width: 100%;
+  padding: 0 20px;
+}
+.row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: stretch;
+}
+.blog_listing .item a {
+  display: grid;
+  gap: 15px;
+}
+.blog_listing .item a img {
+  margin-top: 75px;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 4/3;
+  background: #e9e9e9;
+  object-fit: cover;
+  border-radius: 25px;
+}
+.blog_listing .item p {
+  color: var(--text-color-b);
+  overflow: hidden;
+  text-overflow: ellipsis;
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+}
+.blog_listing .wrapper {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 40px;
+  margin-top: 70px;
+}
+h1 {
+  font-size: 1.25rem;
+  font-weight: bold;
+  font-family: var(--title-font);
+}
